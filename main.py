@@ -3,6 +3,8 @@ from routers import user_router
 from database import engine
 import models.user
 
+import utils.transport
+import utils.session
 # Create database tables
 models.user.Base.metadata.create_all(bind=engine)
 
